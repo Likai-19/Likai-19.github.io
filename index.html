@@ -3,73 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Likai · Hardware Compilers & Simulation</title>
-<meta name="description" content="Likai — hardware description languages, MLIR compiler infrastructure, and cycle-level C++ simulation for fast hardware iteration.">
+<title>Likai</title>
+<meta name="description" content="Likai — compiler and simulation infrastructure for hardware design.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="nav">
   <span class="brand">Likai</span>
   <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
     <a href="https://github.com/Likai-19" target="_blank" rel="noopener">GitHub</a>
   </nav>
 </header>
 
 <main>
   <section class="hero">
-    <p class="eyebrow">Hardware compilers · simulation · tooling</p>
+    <p class="eyebrow">Hardware compilers · simulation</p>
     <h1>Likai</h1>
     <p class="lead">
-      I build compiler and simulation infrastructure for hardware design, with a focus on
-      making agent-driven circuit iteration faster — from a Python-embedded HDL down to
-      cycle-accurate C++ and Verilog.
+      I work on compiler and simulation infrastructure for hardware design.
     </p>
     <div class="actions">
-      <a class="btn primary" href="#projects">See projects</a>
-      <a class="btn" href="https://github.com/Likai-19" target="_blank" rel="noopener">GitHub</a>
-    </div>
-  </section>
-
-  <section id="about" class="block">
-    <h2>About</h2>
-    <p>
-      I work on <strong>pyCircuit</strong>, a hardware description language embedded in Python
-      and compiled through a verified MLIR pipeline to both C++ simulation models and Verilog.
-      Recent work covers a structured IR split
-      (Source ACIR / GFIR / HWIR) and a high-level, cycle-level C++ simulation path that skips
-      heavy hardware lowering for fast functional feedback.
-    </p>
-    <p>
-      My interests sit where compiler engineering meets hardware design: IR design, dialect
-      infrastructure, transaction and routing semantics, and simulation performance.
-    </p>
-  </section>
-
-  <section id="projects" class="block">
-    <h2>Projects</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>pyCircuit</h3>
-        <p>Python-embedded hardware language compiled to C++ and Verilog through MLIR.</p>
-        <a class="more" href="https://github.com/PTO-ISA/pyCircuit" target="_blank" rel="noopener">Repository →</a>
-      </article>
-      <article class="card">
-        <h3>PTOAS</h3>
-        <p>Tooling for the PTO instruction set and its software stack.</p>
-        <a class="more" href="https://github.com/Likai-19/PTOAS" target="_blank" rel="noopener">Repository →</a>
-      </article>
-      <article class="card">
-        <h3>tilelang</h3>
-        <p>Kernel authoring and compilation flows for accelerator programming.</p>
-        <a class="more" href="https://github.com/Likai-19/tilelang" target="_blank" rel="noopener">Repository →</a>
-      </article>
-      <article class="card">
-        <h3>wse-model</h3>
-        <p>Experiments around wafer-scale engine designs and their simulation models.</p>
-        <a class="more" href="https://github.com/Likai-19/wse-model" target="_blank" rel="noopener">Repository →</a>
-      </article>
+      <a class="btn primary" href="https://github.com/Likai-19" target="_blank" rel="noopener">GitHub</a>
     </div>
   </section>
 
